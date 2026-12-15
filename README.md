@@ -32,6 +32,7 @@
 | [0030-substring-with-concatenation-of-all-words](https://github.com/SoumaySoni/LeetCodeJavascript/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
 | [0058-length-of-last-word](https://github.com/SoumaySoni/LeetCodeJavascript/tree/main/0058-length-of-last-word/) | Easy |
 | [0067-add-binary](https://github.com/SoumaySoni/LeetCodeJavascript/tree/main/0067-add-binary/) | Easy |
+| [0242-valid-anagram](https://github.com/SoumaySoni/LeetCodeJavascript/tree/main/0242-valid-anagram/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -73,8 +74,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/SoumaySoni/LeetCodeJavascript/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
+| [0242-valid-anagram](https://github.com/SoumaySoni/LeetCodeJavascript/tree/main/0242-valid-anagram/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/SoumaySoni/LeetCodeJavascript/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0242-valid-anagram](https://github.com/SoumaySoni/LeetCodeJavascript/tree/main/0242-valid-anagram/) | Easy |
 <!---LeetCode Topics End-->
